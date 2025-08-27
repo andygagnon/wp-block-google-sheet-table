@@ -1,0 +1,28 @@
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * It is important to remember that these styles are loaded
+ * on the front end too (for performance reasons), so they
+ * should be carefully used.
+ *
+ * For example, you should avoid using 'display: none !important;'
+ * as it might affect the front end.
+ */
+
+.wp-block-create-block-google-sheet-table-aag {
+	// A simple outline to show the block area in the editor.
+	border: 1px dashed #ccc;
+	padding: 15px;
+	min-height: 100px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+
+.google-sheet-table-aag-error {
+	color: #dc3232;
+	font-weight: 600;
+	text-align: center;
+}
